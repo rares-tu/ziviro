@@ -220,6 +220,7 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
 .check input{width:1.5rem;height:1.5rem;margin-top:.05rem;flex:none;accent-color:var(--ink)}
 .check label{font-weight:400;margin:0}
 fieldset{border:0;border-top:1px solid var(--hair);padding:1.4rem 0 .4rem;margin:0 0 1rem}
+#contact-fields{min-width:0;border:0;padding:0;margin:0}
 legend{font-family:var(--display);font-weight:600;font-size:1.3rem;letter-spacing:-.02em;padding:0 0 .6rem;float:left;width:100%}
 legend + *{clear:both}
 .error-text{color:var(--error);font-weight:500;font-size:.95rem;margin-top:.35rem}
@@ -298,11 +299,6 @@ audio{width:100%}
 .footer-word{display:block;width:100%;height:auto;margin:1rem 0 2rem;opacity:.98}
 .footer-bottom{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;font-size:.9rem}
 .footer-bottom p{margin:0}
-
-/* Platzhalter für selbst zu schreibende Inhalte – vor Abgabe entfernen */
-.todo{background:#FFF3C4;color:var(--ink);border:1.5px dashed var(--coral-text);border-radius:14px;padding:.9rem 1.1rem;margin:1rem 0}
-.todo p{margin:0}
-.placeholder{background:#FFF3C4;color:var(--ink);border:1.5px dashed var(--coral-text);padding:.05rem .45rem;border-radius:6px}
 
 /* Einblenden beim Scrollen (nur mit JS und ohne „Bewegung reduzieren“) */
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}

@@ -65,7 +65,11 @@
     var btn = ev.target.closest("[data-add]");
     if (btn) { addToCart(btn.getAttribute("data-add")); }
     var free = ev.target.closest("[data-free-download]");
-    if (free) { announce("Simulation: Der Download von Ziviro Free würde jetzt starten. Es wurde keine Datei übertragen."); }
+    if (free) {
+      var status = document.getElementById("free-status");
+      status.hidden = false;
+      status.textContent = "Simulation: Der Download von Ziviro Free würde jetzt starten. Es wurde keine Datei übertragen.";
+    }
   });
 
   /* ---------- Warenkorbseite ---------- */
@@ -92,7 +96,8 @@
       b.addEventListener("click", function () {
         setCart(getCart().filter(function (x) { return x !== id; }));
         renderCart(); announce(p.name + " wurde entfernt.");
-        var h = document.getElementById("cart-heading"); if (h) h.focus();
+        var target = filled.hidden ? empty.querySelector("a") : document.getElementById("cart-heading");
+        if (target) target.focus();
       });
       tdA.appendChild(b);
       tr.appendChild(th); tr.appendChild(tdP); tr.appendChild(tdV); tr.appendChild(tdA); tbody.appendChild(tr);
@@ -187,6 +192,8 @@
       contact.hidden = true;
       var s = document.getElementById("contact-success"); s.hidden = false; s.querySelector("h2").focus();
     });
+    var contactFields = contact.querySelector("#contact-fields");
+    if (contactFields) contactFields.disabled = false;
   }
 
   /* Newsletter */

@@ -18,7 +18,7 @@
   <div class="wrap">
     <div>
       <h2 id="consent-title" tabindex="-1">Ihre Privatsphäre-Einstellungen</h2>
-      <p>Die Webseite speichert technisch notwendige Daten wie den Warenkorb und Ihre Cookie-Auswahl. Zur Statistik wird nur bei Einwilligung das Nutzungsverhalten gespeichert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      <p>Die Webseite speichert technisch notwendige Daten wie den Warenkorb und Ihre Cookie-Auswahl. Die Statistik wird nur bei Einwilligung simuliert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
     </div>
     <div>
       <fieldset>
@@ -44,7 +44,7 @@
 <li><a href="shop.html">Preise</a></li>
 <li><a href="ueber-uns.html">Über uns</a></li>
 <li><a href="kontakt.html">Kontakt</a></li>
-<li><a href="warenkorb.html" data-cart-link>Warenkorb<span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
+<li><a href="warenkorb.html" data-cart-link>Warenkorb <span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
       </ul>
     </nav>
   </div>
@@ -55,18 +55,21 @@
 <div class="wrap legal">
   <nav class="toc" aria-label="Inhalt dieser Seite"><ol><li><a href="#verantwortlich">Verantwortliche Stelle</a></li><li><a href="#cookies">Cookies und Analyse</a></li><li><a href="#kontakt">Kontaktformular</a></li><li><a href="#bestellung">Bestellung und Zahlung</a></li><li><a href="#rechte">Ihre Rechte</a></li></ol></nav>
   <div class="legal-body">
-    <p>Hinweis: Alle Prozesse auf der Setite sind simuliert.</p>
+    <p>Hinweis: Kontaktanfragen, Bestellungen, Zahlungen und die Statistik werden hier nur simuliert.</p>
 <h2 id="verantwortlich">Verantwortliche Stelle</h2>
 <p>Ziviro GmbH, Handelskai 94–96, 1200 Wien, datenschutz@ziviro.example</p>
+<p>Beim Aufrufen der Website speichert <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> die IP-Adresse aus Sicherheitsgründen.</p>
 <h2 id="cookies">Cookies und Analyse</h2>
-<p>Die Website speichert im Browser <code>zv_cart</code> (Warenkorb) und <code>zv_consent</code> (Cookie-Auswahl). Diese sind technisch notwendig und brauchen keine Einwilligung. Die Statistik läuft nur nach Einwilligung (§ 165 TKG, Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p>Die Website speichert im Browser (localStorage) <code>zv_cart</code> (Warenkorb) und <code>zv_consent</code> (Cookie-Auswahl). Diese sind technisch notwendig und brauchen keine Einwilligung. Die Artikel bleiben gespeichert, bis man sie entfernt bzw. die Bestellung abschließt. Die Cookie-Auswahl bleibt, bis man sie ändert. Löscht man die Websitedaten, wird beides gelöscht.</p>
+<p>Die Statistik läuft nur nach Einwilligung (§ 165 TKG, Art. 6 Abs. 1 lit. a DSGVO). Wie oft man die Seite aufruft, wird in der Demo nicht gespeichert.</p>
 <h2 id="kontakt">Kontaktformular</h2>
-<p>Der Name, die E-Mail, das Thema und die Nachricht werden zur Beantwortung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. b DSGVO) und danach umgehend gelöscht.</p>
+<p>Der Name, die E-Mail, das Thema und die Nachricht werden zur Beantwortung der Anfrage verarbeitet und danach umgehend gelöscht. Bei Fragen zum Abo gilt z.B. Art. 6 Abs. 1 lit. b DSGVO, bei gesetzlichen Auskunftspflichten lit. c bzw. bei allgemeinen Fragen lit. f (berechtigtes Interesse daran, diese zu beantworten).</p>
 <h2 id="bestellung">Bestellung und Zahlung</h2>
-<p>Der Name, die E-Mail, die Adresse und die Zahlungsart werden zur Vertragserfüllung verarbeitet (Art. 6 Abs. 1 lit. b DSGVO). Die Zahlungsdaten gehen an den Zahlungsanbieter und wird 7 Jahre aufbewahrt.</p>
+<p>Der Name, die E-Mail, die Adresse und die Zahlungsart werden zur Vertragserfüllung verarbeitet (Art. 6 Abs. 1 lit. b DSGVO). Die Zahlungsdaten gehen an den Zahlungsanbieter. Nach der Abwicklung werden die Daten gelöscht, außer man muss sie gesetzlich aufbewahren. Bei Rechnungen und Buchungsbelegen sind das grundsätzlich 7 Jahre ab Jahresende (§ 132 BAO, Art. 6 Abs. 1 lit. c DSGVO).</p>
+<p>Füllt man die Pflichtfelder nicht aus, kann man die Bestellung bzw. das Kontaktformular nicht abschicken.</p>
 <h2 id="rechte">Ihre Rechte</h2>
-<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Die Einwilligung zur Statistik kann jederzeit über die Cookie-Einstellungen widerrufen werden. Beschwerden können Sie bei der österreichischen Datenschutzbehörde einreichen.</p>
-    <p class="muted" style="margin-top:2rem">Stand: 05.12.2026</p>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Die Einwilligung zur Statistik kann jederzeit über die Cookie-Einstellungen widerrufen werden. Die Verarbeitung bis dahin bleibt rechtmäßig. Beschwerden können Sie bei der österreichischen Datenschutzbehörde einreichen.</p>
+    <p class="muted" style="margin-top:2rem">Stand: 06.12.2026</p>
   </div>
 </div>
 </main>
@@ -89,7 +92,7 @@
       <div>
         <h2>Kontakt</h2>
         <p>Ziviro GmbH<br>Handelskai 94–96<br>1200 Wien</p>
-        <ul><li><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></li><li><a href="tel:+431000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
+        <ul><li><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></li><li><a href="tel:+4310000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
       </div>
     </div>
     <img class="footer-word" src="assets/img/wortmarke-hell.svg" alt="" width="1200" height="270">
