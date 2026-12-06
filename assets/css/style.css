@@ -274,6 +274,7 @@ audio{width:100%}
 
 /* Warenkorb */
 .cart-layout{display:grid;gap:3rem;grid-template-columns:1fr}
+.cart-layout > *{min-width:0}
 @media (min-width:62rem){.cart-layout{grid-template-columns:1.5fr 1fr}}
 .summary{background:var(--white);border-radius:var(--r);padding:1.8rem;border:1px solid var(--hair);align-self:start}
 @media (min-width:62rem){.summary{position:sticky;top:1.5rem}}
