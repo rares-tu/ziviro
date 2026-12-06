@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeden Tag ein Häkchen – Ziviro</title>
+<meta name="description" content="Ziviro ist die App, die hilft, durch Gewohnheiten die eigenen Ziele zu erreichen. Gratis nutzbar auf iOS, Android und im Webbrowser.">
+<meta name="theme-color" content="#F5F4F0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/interdisplay-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+  <div class="wrap">
+    <div>
+      <h2 id="consent-title" tabindex="-1">Ihre Privatsphäre-Einstellungen</h2>
+      <p>Die Webseite speichert technisch notwendige Daten wie den Warenkorb und Ihre Cookie-Auswahl. Zur Statistik wird nur bei Einwilligung das Nutzungsverhalten gespeichert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+    <div>
+      <fieldset>
+        <legend>Kategorien</legend>
+        <div class="choice"><input type="checkbox" id="consent-necessary" checked disabled><label for="consent-necessary">Notwendig (immer aktiv)</label></div>
+        <div class="choice"><input type="checkbox" id="consent-analytics"><label for="consent-analytics">Statistik (simuliert)</label></div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost btn-small" id="consent-reject">Nur notwendige</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-save">Auswahl speichern</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-accept">Alle akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Ziviro – zur Startseite" width="190" height="64"></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+<li><a href="index.html" aria-current="page">Start</a></li>
+<li><a href="shop.html">Preise</a></li>
+<li><a href="ueber-uns.html">Über uns</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+<li><a href="warenkorb.html" data-cart-link>Warenkorb<span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+
+<div class="wrap hero">
+  <span class="label">Ziviro · Gewohnheitstracker</span>
+  <h1>Jeden Tag<br>ein Häkchen</h1>
+  <div class="hero-bottom">
+    <p class="lead">Die App, die hilft, durch Gewohnheiten die eigenen Ziele zu erreichen.</p>
+    <div class="btn-row"><a class="btn" href="shop.html">Gratis starten</a><a class="arrow-link" href="#funktionen">So funktioniert’s</a></div>
+  </div>
+  <dl class="meta">
+    <div><dt>Produkt</dt><dd>Gewohnheitstracker</dd></div>
+    <div><dt>Plattformen</dt><dd>iOS · Android · Webbrowser</dd></div>
+    <div><dt>Varianten</dt><dd>Free · Plus · Pro · Lifetime</dd></div>
+    <div><dt>Aus</dt><dd>Wien</dd></div>
+  </dl>
+</div>
+
+<div class="wrap" style="max-width:96rem">
+  <div class="stage reveal">
+    <img class="deko r1" src="assets/img/ring-deko.svg" alt="" width="64" height="64"><img class="deko r2" src="assets/img/ring-deko.svg" alt="" width="64" height="64"><img class="deko r3" src="assets/img/ring-deko.svg" alt="" width="64" height="64">
+    <figure class="phone side"><img src="assets/img/screen-statistik-360.webp" srcset="assets/img/screen-statistik-360.webp 360w, assets/img/screen-statistik.webp 720w" sizes="(min-width: 46rem) 330px, 80vw" width="360" height="760" alt="App-Ansicht „Statistik“ für Laufen: 42 Tage aktuelle Serie, eine Heatmap aus violetten Kästchen und vier Kennzahlen – 86 % Quote in 90 Tagen, längste Serie 58, bester Tag Dienstag, 2 Joker übrig."></figure>
+    <figure class="phone"><img src="assets/img/screen-heute-360.webp" srcset="assets/img/screen-heute-360.webp 360w, assets/img/screen-heute.webp 720w" sizes="(min-width: 46rem) 330px, 80vw" width="360" height="760" alt="App-Ansicht „Heute“: Mittwoch, 3 von 5 erledigt. Wochenleiste Montag bis Sonntag. Abgehakt: Wasser trinken (12 Tage), 10 Minuten lesen (42 Tage), Vokabeln (18 Tage). Offen: Laufen (5 Tage), Kein Handy nach 22 Uhr (3 Tage)."></figure>
+    <figure class="phone side"><img src="assets/img/screen-challenge-360.webp" srcset="assets/img/screen-challenge-360.webp 360w, assets/img/screen-challenge.webp 720w" sizes="(min-width: 46rem) 330px, 80vw" width="360" height="760" alt="App-Ansicht „30 Tage Fokus“: Tag 18 von 30. Ein Raster aus 30 Kreisen, die Tage 1 bis 17 sind hellgrün markiert, Tag 18 ist umrandet. Darunter die heutige Aufgabe: Handy um 21:30 in die Lade – und 10 Minuten lesen."></figure>
+  </div>
+</div>
+
+<section aria-labelledby="claim-h">
+  <div class="wrap reveal">
+    <h2 id="claim-h" class="xl">Ziele erreichen<br><span class="muted">durch Gewohnheiten</span></h2>
+  </div>
+</section>
+
+<section id="funktionen" aria-labelledby="funktionen-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><h2 id="funktionen-h">So funktioniert’s</h2><p>Gewohnheiten festlegen, regelmäßig erledigen, dranbleiben. Alles davon ist gratis nutzbar.</p></div>
+    <ul class="features">
+<li class="reveal"><span class="num">01</span><h3>Tagesansicht</h3><p>Die Dauer jeder Gewohnheit lässt sich feingranular festlegen.</p></li>
+<li class="reveal"><span class="num">02</span><h3>Woche, Monat, Jahr</h3><p>Wochen-, Monats- und Jahresansicht sind ebenfalls vorhanden.</p></li>
+<li class="reveal"><span class="num">03</span><h3>Erfolgsserien</h3><p>Hält man eine Gewohnheit im festgelegten Intervall ein, wächst die Serie – je länger man konsequent durchzieht.</p></li>
+<li class="reveal"><span class="num">04</span><h3>Erinnerungen</h3><p>Die App erinnert, wenn eine Gewohnheit wieder ansteht.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="white" aria-labelledby="demo-h">
+  <div class="wrap demo-wrap">
+    <div class="reveal">
+      <span class="label">Demo</span>
+      <h2 id="demo-h">Einfach ausprobieren</h2>
+      <p class="muted" style="font-size:1.15rem;max-width:26rem">Alle drei Gewohnheiten erledigt? Dann wächst die Erfolgsserie.</p>
+    </div>
+    <div class="demo reveal" id="demo">
+      <fieldset>
+        <legend>Heute</legend>
+        <div class="habit"><input type="checkbox" id="d1"><label for="d1">2 Liter Wasser trinken</label></div>
+        <div class="habit"><input type="checkbox" id="d2"><label for="d2">10 Minuten lesen</label></div>
+        <div class="habit"><input type="checkbox" id="d3"><label for="d3">15 Minuten Vokabeln</label></div>
+      </fieldset>
+      <div class="streak-line"><b id="demo-streak">12</b><span>Tage Erfolgsserie</span></div>
+      <label for="demo-progress" class="visually-hidden">Fortschritt heute</label>
+      <progress id="demo-progress" max="3" value="0">0 von 3</progress>
+      <p id="demo-status" class="status" aria-live="polite">0 von 3 Gewohnheiten heute erledigt.</p>
+      <button type="button" class="btn btn-ghost btn-small toggle" id="demo-sound" aria-pressed="false">Abhak-Ton</button>
+      <audio id="demo-audio" preload="none"><source src="assets/media/check.ogg" type="audio/ogg"><source src="assets/media/check.mp3" type="audio/mpeg"></audio>
+      <p class="hint" style="margin-top:.8rem">Kurzer Klang beim Abhaken. Nur wenn eingeschaltet.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="plans-h">
+  <div class="wrap">
+    <div class="section-head reveal"><h2 id="plans-h">Vier Varianten</h2><p>Gratis nutzbar, als Monatsabo oder durch eine Einmalzahlung.</p></div>
+    <ul class="plans reveal">
+      <li><a href="shop.html#p-free"><b>Free</b><span class="desc">Bis zu 5 Gewohnheiten</span><span class="pr">0 €</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="shop.html#p-plus"><b>Plus</b><span class="desc">Beliebig viele Gewohnheiten, Synchronisation</span><span class="pr">1,99 € / Monat</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="shop.html#p-pro"><b>Pro</b><span class="desc">Alles aus Plus, dazu Ziele mit Etappen</span><span class="pr">4,99 € / Monat</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="shop.html#p-life"><b>Lifetime</b><span class="desc">Alles aus Pro, ohne Synchronisation</span><span class="pr">99 €</span><span class="go" aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="big">Heute anfangen<br>Morgen eine Erfolgsserie</p>
+      <div class="btn-row"><a class="btn btn-light" href="shop.html">Gratis starten</a></div>
+    </div>
+    <div class="footer-grid">
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul><li><a href="index.html#funktionen">Funktionen</a></li><li><a href="shop.html">Preise</a></li><li><a href="warenkorb.html">Warenkorb</a></li><li><a href="lizenz.html">Lizenzbedingungen</a></li></ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li><li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li><li><a href="medien.html">Medien &amp; Urheberrecht</a></li><li><button type="button" class="linklike" data-consent-open>Cookie-Einstellungen</button></li></ul>
+      </nav>
+      <div>
+        <h2>Kontakt</h2>
+        <p>Ziviro GmbH<br>Handelskai 94–96<br>1200 Wien</p>
+        <ul><li><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></li><li><a href="tel:+431000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
+      </div>
+    </div>
+    <img class="footer-word" src="assets/img/wortmarke-hell.svg" alt="" width="1200" height="270">
+    <div class="footer-bottom">
+      <p>© 2026 Ziviro GmbH</p>
+      <p>Fiktives Unternehmen – Übungsprojekt der LVA „Daten- und Informatikrecht“. Alle Bestellprozesse sind simuliert.</p>
+    </div>
+  </div>
+</footer>
+<div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

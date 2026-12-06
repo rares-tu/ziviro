@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preise – Ziviro</title>
+<meta name="description" content="Ziviro Free, Plus, Pro und Lifetime. Alle Preise inklusive 20 % USt.">
+<meta name="theme-color" content="#F5F4F0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/interdisplay-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+  <div class="wrap">
+    <div>
+      <h2 id="consent-title" tabindex="-1">Ihre Privatsphäre-Einstellungen</h2>
+      <p>Die Webseite speichert technisch notwendige Daten wie den Warenkorb und Ihre Cookie-Auswahl. Zur Statistik wird nur bei Einwilligung das Nutzungsverhalten gespeichert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+    <div>
+      <fieldset>
+        <legend>Kategorien</legend>
+        <div class="choice"><input type="checkbox" id="consent-necessary" checked disabled><label for="consent-necessary">Notwendig (immer aktiv)</label></div>
+        <div class="choice"><input type="checkbox" id="consent-analytics"><label for="consent-analytics">Statistik (simuliert)</label></div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost btn-small" id="consent-reject">Nur notwendige</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-save">Auswahl speichern</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-accept">Alle akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Ziviro – zur Startseite" width="190" height="64"></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="shop.html" aria-current="page">Preise</a></li>
+<li><a href="ueber-uns.html">Über uns</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+<li><a href="warenkorb.html" data-cart-link>Warenkorb<span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+
+<div class="wrap page-hero"><span class="label">Preise</span><h1>Preise</h1><p class="lead">Alle Preise inkl. 20 % USt. Nutzung ab 16 Jahren.</p></div>
+<div class="wrap" style="padding-bottom:clamp(4rem,8vw,7rem)">
+  <h2 class="visually-hidden">Angebote</h2>
+  <div class="pricing reveal">
+    <article class="price-card" aria-labelledby="p-free">
+      <h3 id="p-free">Free</h3>
+      <p class="price">0 €</p><p class="muted">Gratis nutzbar, ohne Ablaufdatum</p>
+      <ul><li>Bis zu 5 Gewohnheiten</li><li>Tagesansicht mit festlegbarer Dauer</li><li>Wochen-, Monats- und Jahresansicht</li><li>Erfolgsserien &amp; Erinnerungen</li></ul>
+      <div class="actions"><button type="button" class="btn btn-ghost" data-free-download>Gratis laden <span class="visually-hidden">(Free)</span></button></div>
+    </article>
+    <article class="price-card featured" aria-labelledby="p-plus">
+      <span class="tag">Beliebt</span>
+      <h3 id="p-plus" style="margin-bottom:1.2rem">Plus</h3>
+      <p class="price">1,99 € <small>/ Monat</small></p><p class="muted">Monatsabo</p>
+      <ul><li>Beliebig viele Gewohnheiten</li><li>Synchronisation zwischen den Geräten</li><li>Fokus-Timer</li><li>2 Joker-Tage pro Monat</li></ul>
+      <div class="actions"><button type="button" class="btn btn-light" data-add="plus-monat">Plus in den Warenkorb</button></div>
+    </article>
+    <article class="price-card" aria-labelledby="p-pro">
+      <h3 id="p-pro">Pro</h3>
+      <p class="price">4,99 € <small>/ Monat</small></p><p class="muted">Monatsabo</p>
+      <ul><li>Alles aus Plus</li><li>Ziele mit Etappen</li><li>Wochenrückblick &amp; ausführliche Statistik</li><li>Beliebige Challenge-Pakete</li><li>Export als CSV oder PDF</li></ul>
+      <div class="actions"><button type="button" class="btn" data-add="pro-monat">Pro in den Warenkorb</button></div>
+    </article>
+    <article class="price-card" aria-labelledby="p-life">
+      <h3 id="p-life">Lifetime</h3>
+      <p class="price">99 € <small>einmalig</small></p><p class="muted">Einmalzahlung</p>
+      <ul><li>Alle Funktionen aus Pro</li><li>Ohne Synchronisation zwischen den Geräten</li><li>Version zum Kaufzeitpunkt</li></ul>
+      <div class="actions"><button type="button" class="btn" data-add="lifetime">Lifetime in den Warenkorb</button></div>
+    </article>
+  </div>
+  <p class="muted" style="margin-top:1.4rem;font-size:.95rem">Es kann nur ein Abo gleichzeitig im Warenkorb liegen. Es gelten die <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+</div>
+
+<section class="white" aria-labelledby="vergleich-h">
+  <div class="wrap">
+    <div class="section-head reveal"><h2 id="vergleich-h">Im Vergleich</h2></div>
+    <div class="table-wrap reveal" tabindex="0" role="region" aria-labelledby="vergleich-cap">
+      <table>
+        <caption id="vergleich-cap">Funktionen je Variante</caption>
+        <thead><tr><th scope="col">Funktion</th><th scope="col">Free</th><th scope="col">Plus</th><th scope="col">Pro</th><th scope="col">Lifetime</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Gewohnheiten</th><td>bis 5</td><td>beliebig viele</td><td>beliebig viele</td><td>beliebig viele</td></tr>
+          <tr><th scope="row">Tages-, Wochen-, Monats- und Jahresansicht</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Erfolgsserien &amp; Erinnerungen</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Fokus-Timer</th><td>–</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Joker-Tage</th><td>–</td><td>2 pro Monat</td><td>2 pro Monat</td><td>2 pro Monat</td></tr>
+          <tr><th scope="row">Ziele mit Etappen</th><td>–</td><td>–</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Wochenrückblick &amp; ausführliche Statistik</th><td>–</td><td>–</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Challenge-Pakete</th><td>–</td><td>–</td><td>beliebige</td><td>beliebige</td></tr>
+          <tr><th scope="row">Export als CSV oder PDF</th><td>–</td><td>–</td><td>Ja</td><td>Ja</td></tr>
+          <tr><th scope="row">Synchronisation zwischen den Geräten</th><td>–</td><td>Ja</td><td>Ja</td><td>–</td></tr>
+          <tr><th scope="row">Preis</th><td>0 €</td><td>1,99 € / Monat</td><td>4,99 € / Monat</td><td>99 € einmalig</td></tr>
+          <tr><th scope="row">Umfang</th><td>unbefristet</td><td>Abo</td><td>Abo</td><td>Version zum Kaufzeitpunkt</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="faq-h">
+  <div class="wrap statement">
+    <h2 id="faq-h">FAQ</h2>
+    <div class="reveal">
+      <details><summary>Was passiert, wenn ich einen Tag verpasse?</summary><p>Mit Plus, Pro oder Lifetime gibt es zwei Joker-Tage pro Monat, sodass zwei verpasste Tage die Erfolgsserie nicht beenden. In Free beginnt die Serie neu.</p></details>
+      <details><summary>Wo finde ich die Bedingungen zu Abo und Lifetime?</summary><p>In den <a href="lizenz.html">Lizenzbedingungen</a>.</p></details>
+      <details><summary>Welche Zahlungsarten gibt es?</summary><p>Kreditkarte, EPS oder Wallet. Hier ist alles nur simuliert – es wird nichts abgebucht.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="big">Heute anfangen<br>Morgen eine Erfolgsserie</p>
+      <div class="btn-row"><a class="btn btn-light" href="shop.html">Gratis starten</a></div>
+    </div>
+    <div class="footer-grid">
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul><li><a href="index.html#funktionen">Funktionen</a></li><li><a href="shop.html">Preise</a></li><li><a href="warenkorb.html">Warenkorb</a></li><li><a href="lizenz.html">Lizenzbedingungen</a></li></ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li><li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li><li><a href="medien.html">Medien &amp; Urheberrecht</a></li><li><button type="button" class="linklike" data-consent-open>Cookie-Einstellungen</button></li></ul>
+      </nav>
+      <div>
+        <h2>Kontakt</h2>
+        <p>Ziviro GmbH<br>Handelskai 94–96<br>1200 Wien</p>
+        <ul><li><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></li><li><a href="tel:+431000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
+      </div>
+    </div>
+    <img class="footer-word" src="assets/img/wortmarke-hell.svg" alt="" width="1200" height="270">
+    <div class="footer-bottom">
+      <p>© 2026 Ziviro GmbH</p>
+      <p>Fiktives Unternehmen – Übungsprojekt der LVA „Daten- und Informatikrecht“. Alle Bestellprozesse sind simuliert.</p>
+    </div>
+  </div>
+</footer>
+<div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

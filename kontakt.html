@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Ziviro</title>
+<meta name="description" content="So erreichen Sie Ziviro: Kontaktformular, E-Mail, Telefon und Anschrift.">
+<meta name="theme-color" content="#F5F4F0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/interdisplay-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+  <div class="wrap">
+    <div>
+      <h2 id="consent-title" tabindex="-1">Ihre Privatsphäre-Einstellungen</h2>
+      <p>Die Webseite speichert technisch notwendige Daten wie den Warenkorb und Ihre Cookie-Auswahl. Zur Statistik wird nur bei Einwilligung das Nutzungsverhalten gespeichert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+    <div>
+      <fieldset>
+        <legend>Kategorien</legend>
+        <div class="choice"><input type="checkbox" id="consent-necessary" checked disabled><label for="consent-necessary">Notwendig (immer aktiv)</label></div>
+        <div class="choice"><input type="checkbox" id="consent-analytics"><label for="consent-analytics">Statistik (simuliert)</label></div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost btn-small" id="consent-reject">Nur notwendige</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-save">Auswahl speichern</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-accept">Alle akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Ziviro – zur Startseite" width="190" height="64"></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="shop.html">Preise</a></li>
+<li><a href="ueber-uns.html">Über uns</a></li>
+<li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+<li><a href="warenkorb.html" data-cart-link>Warenkorb<span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+
+<div class="wrap page-hero"><span class="label">Kontakt</span><h1>Kontakt</h1><p class="lead">Fragen zur App, zur Bestellung oder zu Ihren Daten? Schreiben Sie uns.</p></div>
+<div class="wrap cart-layout" style="padding-bottom:clamp(4rem,8vw,7rem)">
+  <div>
+    <h2 id="form-h" style="font-size:2rem">Nachricht schreiben</h2>
+    <form id="contact-form" novalidate aria-labelledby="form-h">
+      <div class="error-summary" tabindex="-1" hidden role="group" aria-labelledby="ct-err-h"><h2 id="ct-err-h">Bitte korrigieren:</h2><ul></ul></div>
+      <p class="hint">Alle Felder sind Pflichtfelder.</p>
+      <div class="field"><label for="ct-name">Name</label><input type="text" id="ct-name" name="ct-name" autocomplete="name" aria-describedby="ct-name-error" required><p class="error-text" id="ct-name-error"></p></div>
+      <div class="field"><label for="ct-email">E-Mail-Adresse</label><input type="email" id="ct-email" name="email" autocomplete="email" aria-describedby="ct-email-error" required><p class="error-text" id="ct-email-error"></p></div>
+      <div class="field"><label for="ct-topic">Thema</label><select id="ct-topic" name="topic" aria-describedby="ct-topic-error" required>
+        <option value="">Bitte wählen</option><option>Frage zur App</option><option>Bestellung &amp; Rechnung</option><option>Abo kündigen</option><option>Datenschutz-Anfrage</option><option>Barrierefreiheit</option><option>Presse &amp; Kooperationen</option><option>Beschwerde</option></select><p class="error-text" id="ct-topic-error"></p></div>
+      <div class="field"><label for="ct-msg">Ihre Nachricht</label><textarea id="ct-msg" name="message" aria-describedby="ct-msg-error" required></textarea><p class="error-text" id="ct-msg-error"></p></div>
+      <p class="hint">Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      <button type="submit" class="btn">Nachricht senden</button>
+    </form>
+    <div id="contact-success" class="success-box" hidden><h2 tabindex="-1">Vielen Dank für Ihre Nachricht!</h2><p>Sie wurde (simuliert) verschickt. Wir melden uns per E-Mail.</p></div>
+  </div>
+  <aside class="summary" aria-labelledby="erreich-h">
+    <h2 id="erreich-h">So erreichen Sie uns</h2>
+    <dl class="facts">
+      <dt>Anschrift</dt><dd>Ziviro GmbH<br>Handelskai 94–96<br>1200 Wien, Österreich</dd>
+      <dt>E-Mail</dt><dd><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></dd>
+      <dt>Telefon</dt><dd><a href="tel:+431000000">+43 1 000 00 00</a><br>Mo–Fr 9–16 Uhr</dd>
+      <dt>Datenschutz</dt><dd><a href="mailto:datenschutz@ziviro.example">datenschutz@ziviro.example</a></dd>
+      <dt>Barrierefreiheit</dt><dd><a href="mailto:barrierefreiheit@ziviro.example">barrierefreiheit@ziviro.example</a></dd>
+    </dl>
+  </aside>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="big">Heute anfangen<br>Morgen eine Erfolgsserie</p>
+      <div class="btn-row"><a class="btn btn-light" href="shop.html">Gratis starten</a></div>
+    </div>
+    <div class="footer-grid">
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul><li><a href="index.html#funktionen">Funktionen</a></li><li><a href="shop.html">Preise</a></li><li><a href="warenkorb.html">Warenkorb</a></li><li><a href="lizenz.html">Lizenzbedingungen</a></li></ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li><li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li><li><a href="medien.html">Medien &amp; Urheberrecht</a></li><li><button type="button" class="linklike" data-consent-open>Cookie-Einstellungen</button></li></ul>
+      </nav>
+      <div>
+        <h2>Kontakt</h2>
+        <p>Ziviro GmbH<br>Handelskai 94–96<br>1200 Wien</p>
+        <ul><li><a href="mailto:hallo@ziviro.example">hallo@ziviro.example</a></li><li><a href="tel:+431000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
+      </div>
+    </div>
+    <img class="footer-word" src="assets/img/wortmarke-hell.svg" alt="" width="1200" height="270">
+    <div class="footer-bottom">
+      <p>© 2026 Ziviro GmbH</p>
+      <p>Fiktives Unternehmen – Übungsprojekt der LVA „Daten- und Informatikrecht“. Alle Bestellprozesse sind simuliert.</p>
+    </div>
+  </div>
+</footer>
+<div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
